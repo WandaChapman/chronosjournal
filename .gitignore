@@ -1,0 +1,77 @@
+# Cursor rules and config
+.cursor/
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build outputs
+**/.next/
+**/out/
+**/dist/
+**/build/
+**/artifacts/
+**/cache/
+**/coverage/
+**/types/
+**/deployments/
+**/fhevmTemp/
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.*.local
+*.env
+
+# Logs
+*.log
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+**/.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Vercel
+.vercel/
+**/.vercel/
+
+# Lock files (optional - uncomment if you want to ignore them)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage
+.coverage_artifacts
+.coverage_cache
+.coverage_contracts
+coverage.json
+
+# Package manager
+.pnp.*
+pnpm-lock.yaml
+yarn.lock
+
