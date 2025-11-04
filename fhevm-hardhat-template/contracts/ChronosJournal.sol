@@ -6,6 +6,7 @@ import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 
 /// @title ChronosJournal - Privacy-Preserving Time Tracking and Analytics
 /// @notice A FHEVM-enabled contract for encrypted time tracking and efficiency analysis
+/// @dev All time data is encrypted using euint32 and euint8 types
 contract ChronosJournal is ZamaEthereumConfig {
     // ============ Constants ============
     uint8 public constant CATEGORY_WORK = 1;
