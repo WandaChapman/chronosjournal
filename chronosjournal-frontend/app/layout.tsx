@@ -5,7 +5,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "ChronosJournal - Privacy-Preserving Time Tracking",
-  description: "Track your time in complete privacy. Analyze efficiency with encrypted data.",
+  description: "Track your time in complete privacy. Analyze efficiency with encrypted data using FHEVM.",
 };
 
 export default function RootLayout({
