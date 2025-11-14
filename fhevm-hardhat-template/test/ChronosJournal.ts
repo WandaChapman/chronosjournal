@@ -26,6 +26,7 @@ describe("ChronosJournal", function () {
   describe("Deployment", function () {
     it("Should deploy with correct address", async function () {
       expect(chronosJournal.target).to.not.equal(ethers.ZeroAddress);
+      expect(chronosJournal.target).to.be.a("string");
     });
   });
 
