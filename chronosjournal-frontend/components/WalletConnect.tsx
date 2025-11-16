@@ -20,7 +20,7 @@ export function WalletConnect() {
     return (
       <div className="flex items-center space-x-3">
         <div className="flex items-center space-x-2 text-sm">
-          <div className="w-2 h-2 rounded-full bg-green-500" />
+          <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
           <span className="font-mono text-muted-foreground">{shortAddress}</span>
           <span className="text-xs text-muted-foreground">({networkName})</span>
         </div>
