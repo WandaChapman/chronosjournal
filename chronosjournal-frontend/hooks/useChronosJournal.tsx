@@ -36,6 +36,7 @@ export function useChronosJournal({
     const chainIdStr = chainId.toString();
     const deployment = ChronosJournalAddresses[chainIdStr as keyof typeof ChronosJournalAddresses];
     
+    // Check if contract is deployed on this chain
     if (!deployment || !deployment.address || deployment.address === "0x0000000000000000000000000000000000000000") {
       setContract(undefined);
       setContractWithSigner(undefined);
