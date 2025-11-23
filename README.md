@@ -23,8 +23,8 @@ chronosjournal/
 
 ### Smart Contracts
 - Solidity 0.8.27
-- FHEVM v0.9
-- Hardhat
+- FHEVM v0.9.1
+- Hardhat 2.26.0
 
 ### Frontend
 - Next.js 15 (Static Export)
