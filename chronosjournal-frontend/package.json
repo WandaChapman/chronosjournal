@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@zama-fhe/relayer-sdk": "^0.3.0-5",
-    "autoprefixer": "^10.4.21",
+    "autoprefixer": "^10.4.22",
     "clsx": "^2.1.1",
     "ethers": "^6.13.0",
     "idb": "^8.0.3",
